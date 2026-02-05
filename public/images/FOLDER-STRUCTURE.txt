@@ -1,0 +1,60 @@
+📁 IMAGE FOLDER STRUCTURE (SIMPLIFIED)
+═══════════════════════════════════════════════════════
+
+public/
+└── images/
+    ├── README.md (📖 Read this first!)
+    ├── FOLDER-STRUCTURE.txt (📋 This file)
+    │
+    ├── 📁 how-we-met/
+    │   ├── README.txt
+    │   └── Add 3 photos:
+    │        ✅ meet-photo-1.jpg
+    │        ✅ meet-photo-2.jpg
+    │        ✅ meet-photo-3.jpg
+    │
+    ├── 📁 memory-gallery/
+    │   ├── README.txt
+    │   └── Add many photos:
+    │        ✅ memory-1.jpg, memory-2.jpg, memory-3.jpg...
+    │        (Or use descriptive names)
+    │        (Add as many as you want!)
+    │
+    └── 📁 interactive-fun/
+        ├── README.txt
+        └── Add exactly 4 photos:
+             ✅ photo1.jpg
+             ✅ photo2.jpg
+             ✅ photo3.jpg
+             ✅ photo4.jpg
+
+
+═══════════════════════════════════════════════════════
+TOTAL: 3 Folders Only
+
+WHY ONLY 3?
+These are the ONLY sections in your website that have
+photo placeholders in the code right now.
+
+MINIMUM PHOTOS NEEDED: 7
+- 3 for How We Met
+- 0+ for Memory Gallery (add as many as you want!)
+- 4 for Interactive Fun
+
+═══════════════════════════════════════════════════════
+QUICK REFERENCE:
+
+✅ Supported: .jpg, .png, .webp
+✅ Size: Under 2MB per image
+✅ Names: lowercase-with-hyphens.jpg
+✅ Quality: At least 1000px width recommended
+
+═══════════════════════════════════════════════════════
+
+📍 WHERE PHOTOS APPEAR:
+
+1. How We Met → Below the story cards in "How We Met" section
+2. Memory Gallery → Main photo gallery grid
+3. Interactive Fun → Heart explosion animation (click heart to see)
+
+═══════════════════════════════════════════════════════
