@@ -240,6 +240,7 @@ const InteractiveFun = () => {
                   <img
                     src={photo}
                     alt={`Memory ${index + 1}`}
+                    loading="lazy"
                     className="w-full h-full object-cover"
                   />
                 </motion.div>

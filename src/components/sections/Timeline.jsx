@@ -96,11 +96,11 @@ const Timeline = () => {
 
         {/* Timeline */}
         <div className="relative">
-          {/* Timeline line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-romantic-pink via-romantic-blush to-romantic-deeper" />
+          {/* Timeline line - centered on desktop, left on mobile */}
+          <div className="absolute left-6 md:left-1/2 md:transform md:-translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-romantic-pink via-romantic-blush to-romantic-deeper" />
 
           {/* Timeline events */}
-          <div className="space-y-12">
+          <div className="space-y-8 md:space-y-12">
             {timelineEvents.map((event, index) => (
               <motion.div
                 key={index}
@@ -109,7 +109,35 @@ const Timeline = () => {
                 animate={isVisible ? { opacity: 1, y: 0 } : {}}
                 transition={{ delay: index * 0.15, duration: 0.6 }}
               >
-                <div className="flex items-center justify-between">
+                {/* Mobile layout - stacked vertically */}
+                <div className="md:hidden flex items-start gap-4">
+                  {/* Timeline dot */}
+                  <motion.div
+                    className="flex-shrink-0 z-10"
+                    initial={{ scale: 0 }}
+                    animate={isVisible ? { scale: 1 } : {}}
+                    transition={{ delay: index * 0.15 + 0.3, type: 'spring' }}
+                  >
+                    <div className={`w-12 h-12 rounded-full bg-gradient-to-br ${event.color} flex items-center justify-center shadow-lg`}>
+                      <event.icon className="w-5 h-5 text-white" />
+                    </div>
+                  </motion.div>
+
+                  {/* Content card */}
+                  <motion.div
+                    className="glass p-5 rounded-2xl hover:border-romantic-pink/30 transition-all duration-300 flex-1"
+                    whileHover={{ y: -5 }}
+                  >
+                    <span className={`inline-block px-3 py-1 rounded-full text-xs font-medium bg-gradient-to-r ${event.color} text-white mb-3`}>
+                      {event.date}
+                    </span>
+                    <h3 className="text-lg font-display text-white mb-2">{event.title}</h3>
+                    <p className="text-white/60 text-sm leading-relaxed">{event.description}</p>
+                  </motion.div>
+                </div>
+
+                {/* Desktop layout - alternating sides */}
+                <div className="hidden md:flex items-center justify-between">
                   {/* Left side */}
                   <div className="w-5/12 pr-8">
                     {index % 2 === 0 && (

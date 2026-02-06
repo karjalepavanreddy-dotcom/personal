@@ -130,6 +130,7 @@ const MemoryGallery = () => {
                 <img
                   src={memory.src}
                   alt={memory.caption}
+                  loading="lazy"
                   className="w-full h-full object-cover rounded-2xl transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
